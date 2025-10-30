@@ -1,3 +1,9 @@
+# **VPBank Hackathon 2025 - Senior Track - HackToHire**
+## **Challenge List - Overview**
+
+## **Detail at: [VPBank Hackathon 2025 - Senior Track](https://drive.google.com/drive/u/0/folders/1wrTU2u59QiArP9Qcklp5qHpBjSQp2Thq)**
+
+# ***Summary***
 | STT | Tên Challenge | Background (Bối cảnh) | Yêu cầu (Requirement) | Tech Stack |
 | :-- | :-- | :-- | :-- | :-- |
 | 1 | Detection and Response by Automation Flow Management and AI | Hệ thống CNTT phức tạp, cần phản ứng sự cố nhanh giảm thiểu rủi ro bảo mật | Tạo giải pháp tự động, AI giảm thời gian phản ứng, hỗ trợ tạo runbook | LLM AI, n8n, PostgreSQL, Docker, Kubernetes |
